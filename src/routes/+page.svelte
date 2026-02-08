@@ -9,9 +9,9 @@
   import RelatedLinks from '$lib/components/RelatedLinks.svelte';
 
   // Article metadata
-  let headline = 'Become a force for good. Join our next class.';
-  let byline = 'NYCity News Service';
-  let pubDate = '2026-01-31';
+  let headline = 'Breaking News: This is my second attempt at the homework.';
+  let byline = 'Good Student';
+  let pubDate = '2026-02-08';
 
   // Related stories
   const relatedStories = [
